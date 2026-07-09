@@ -1,4 +1,4 @@
-const menu=[['Hamburguesa',5],['Pizza',8],['Gaseosa',2]];
+const menu=[['Hamburguesa',3],['Papas',2.5],['Gaseosa',0.5]];
 let cart={};
 const m=document.getElementById('m'),c=document.getElementById('c'),t=document.getElementById('t');
 menu.forEach(([n,p])=>{let b=document.createElement('button');b.textContent=`${n} $${p}`;b.onclick=()=>{cart[n]=(cart[n]||{q:0,p});cart[n].q++;r()};m.appendChild(b)});
